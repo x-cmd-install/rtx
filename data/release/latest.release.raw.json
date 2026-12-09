@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 13127,
       "digest": "sha256:47b7724534c8f9fd2907b5ac05dffc6d1fb0b113be933e737c51b02f62400e1a",
-      "download_count": 13,
+      "download_count": 17,
       "created_at": "2026-12-07T11:10:32Z",
       "updated_at": "2026-12-07T11:10:33Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/install.ps1"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 306,
       "digest": "sha256:f77c9d9529f1fa957528fae7e9eba693554f9a51a9bcf8c5e8cf8edf0bf189d2",
-      "download_count": 204,
+      "download_count": 424,
       "created_at": "2026-12-07T11:10:32Z",
       "updated_at": "2026-12-07T11:10:33Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/install.ps1.minisig"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5679,
       "digest": "sha256:97e1cb03cbfbbca49fc5494f86a85b4d098d00aa416f7122cf72ab0b521f4623",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-07T11:10:32Z",
       "updated_at": "2026-12-07T11:10:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/install.ps1.sig"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 18609,
       "digest": "sha256:ea8c7ff9b4c75d23d8818d4ef53486f701d3a1b7cc11b0713c12bc1361602d55",
-      "download_count": 1023,
+      "download_count": 2805,
       "created_at": "2026-12-07T11:10:32Z",
       "updated_at": "2026-12-07T11:10:33Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/install.sh"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 305,
       "digest": "sha256:d84fc52b6c2bb623b178a8d3241f88e53ed6cb78887a15764db44b604930e66e",
-      "download_count": 1151,
+      "download_count": 3082,
       "created_at": "2026-12-07T11:10:33Z",
       "updated_at": "2026-12-07T11:10:33Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/install.sh.minisig"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 7028,
       "digest": "sha256:6fb9683f14af157028fa2e43578f89ad307eed573fd553d6c8ebcd2212684b94",
-      "download_count": 32,
+      "download_count": 72,
       "created_at": "2026-12-07T11:10:33Z",
       "updated_at": "2026-12-07T11:10:33Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/install.sh.sig"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 202654192,
       "digest": "sha256:15f4b344c32afe2a12cbefd2a8005341de17f7cf06d0ea5172158ddf01beee95",
-      "download_count": 7,
+      "download_count": 13,
       "created_at": "2026-12-07T11:10:33Z",
       "updated_at": "2026-12-07T11:10:51Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-freebsd-x64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 71698824,
       "digest": "sha256:f2882feee11a6ca59e01fc66539c20c9c9d0929825d1d8a396658730137ba21f",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-07T11:10:33Z",
       "updated_at": "2026-12-07T11:10:39Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-freebsd-x64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 42855384,
       "digest": "sha256:288040d022ce2e90285f254877ecfa52cf2f3178c1e37fe133f377eaf60d56c0",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-07T11:10:33Z",
       "updated_at": "2026-12-07T11:10:37Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-freebsd-x64.tar.xz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 49699060,
       "digest": "sha256:4fcffa85137ab68611ec70e20264ab8de83cbd78319b64b8f4b37edc1be0ca48",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-07T11:10:33Z",
       "updated_at": "2026-12-07T11:10:38Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-freebsd-x64.tar.zst"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 175555456,
       "digest": "sha256:6a229559d0f862ab0d336bea6878fe969b4833c3ee334506fb1c9b20c65365c6",
-      "download_count": 502,
+      "download_count": 1160,
       "created_at": "2026-12-07T11:10:33Z",
       "updated_at": "2026-12-07T11:10:49Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-arm64"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 175629856,
       "digest": "sha256:9a3e30e5dbfe6a46fbba02e87d01a80b0ad0d078dfab5d35ced41373d0ca9388",
-      "download_count": 35,
+      "download_count": 174,
       "created_at": "2026-12-07T11:10:38Z",
       "updated_at": "2026-12-07T11:10:50Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-arm64-musl"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 66702625,
       "digest": "sha256:257420de4374d9ff6510f7994517e5c89a49d9b70535e75890e3a4feef5681c8",
-      "download_count": 68,
+      "download_count": 140,
       "created_at": "2026-12-07T11:10:39Z",
       "updated_at": "2026-12-07T11:10:45Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-arm64-musl.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 37467760,
       "digest": "sha256:4f72607a5dc3221b6437d985349fac055ffdda0db67fb5117c74ff6871cb5d6c",
-      "download_count": 39,
+      "download_count": 46,
       "created_at": "2026-12-07T11:10:40Z",
       "updated_at": "2026-12-07T11:10:44Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-arm64-musl.tar.xz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 46793428,
       "digest": "sha256:42851988769ae31e0bd747f2ab5570449fbca852434f1afdd65b8901b680d7d6",
-      "download_count": 26,
+      "download_count": 31,
       "created_at": "2026-12-07T11:10:44Z",
       "updated_at": "2026-12-07T11:10:48Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-arm64-musl.tar.zst"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 66461714,
       "digest": "sha256:01d635da901f6230e0d2fdb6b173d539e7a94f9ab1c54c8ab676523b00988985",
-      "download_count": 1136,
+      "download_count": 3956,
       "created_at": "2026-12-07T11:10:46Z",
       "updated_at": "2026-12-07T11:10:49Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-arm64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 37332864,
       "digest": "sha256:bb1375b3af9e4cc0a4d90703263c3be545a3ab9defa26d20248ada82849f6890",
-      "download_count": 177,
+      "download_count": 354,
       "created_at": "2026-12-07T11:10:48Z",
       "updated_at": "2026-12-07T11:10:49Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-arm64.tar.xz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 46510559,
       "digest": "sha256:667abd985b581205e27a8d24938d97ac76398741c61fb1bc22a7b8725e7ae8f5",
-      "download_count": 6760,
+      "download_count": 21165,
       "created_at": "2026-12-07T11:10:49Z",
       "updated_at": "2026-12-07T11:10:51Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-arm64.tar.zst"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 188977876,
       "digest": "sha256:bf0344fc23c1203a401e388d00e8fab06f0899824dc78260e4484b75440049e2",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-07T11:10:49Z",
       "updated_at": "2026-12-07T11:11:08Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-armv7"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 189328980,
       "digest": "sha256:3c67915d249e20d898b904fa98ad6b443b057def69e474e3784ab96b66b4b9b0",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-07T11:10:50Z",
       "updated_at": "2026-12-07T11:11:07Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-armv7-musl"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 70392792,
       "digest": "sha256:46e88e1235de19ec57d4254469e338b64ac4fe71145158fabe39357bc335c4a6",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-07T11:10:51Z",
       "updated_at": "2026-12-07T11:10:58Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-armv7-musl.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 40035948,
       "digest": "sha256:ed2bb68921500db2f40f601bd172e6309c8095dd5aa7889fc1fe936e75083ba4",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-07T11:10:51Z",
       "updated_at": "2026-12-07T11:10:56Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-armv7-musl.tar.xz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 50150208,
       "digest": "sha256:d2ef50e9fa3f194ce9b82f579057247fd4d245ddad7223f01f6270137a7427eb",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-07T11:10:52Z",
       "updated_at": "2026-12-07T11:10:57Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-armv7-musl.tar.zst"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 71182466,
       "digest": "sha256:ab52678cb0ae68100dc99b4a41efebb180a509d9bc88ab9277df94ca0dd01074",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-07T11:10:57Z",
       "updated_at": "2026-12-07T11:11:04Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-armv7.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 40609060,
       "digest": "sha256:be4061609fe5228226e8efbd0abb1fcd2801a89932f195eeeb0507108e58a2fd",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-07T11:10:58Z",
       "updated_at": "2026-12-07T11:11:02Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-armv7.tar.xz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 50848665,
       "digest": "sha256:41ec92eb7e8a1f92d23cedd15834cf42ef1b4d54ce198afc1c9e552be97aa8be",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-07T11:10:58Z",
       "updated_at": "2026-12-07T11:11:04Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-armv7.tar.zst"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 205352896,
       "digest": "sha256:144e9d71401f86e975375a1b466e8ee419f2e0c3f7a5d5d217e436545e1cc624",
-      "download_count": 1513,
+      "download_count": 3588,
       "created_at": "2026-12-07T11:11:03Z",
       "updated_at": "2026-12-07T11:11:18Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-x64"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 185748144,
       "digest": "sha256:a3c6367e05302bb28650da1937ea0c1f3aeef252a74bb1df84cb1c2bb670e1d8",
-      "download_count": 165,
+      "download_count": 482,
       "created_at": "2026-12-07T11:11:04Z",
       "updated_at": "2026-12-07T11:11:18Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-x64-musl"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 59523989,
       "digest": "sha256:1a1413b809cc756184053f8e589b3d92acbcae04e447946fc217b64d5d46ea1f",
-      "download_count": 217,
+      "download_count": 728,
       "created_at": "2026-12-07T11:11:04Z",
       "updated_at": "2026-12-07T11:11:09Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-x64-musl.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 36462908,
       "digest": "sha256:b2bd8eb4c719c861eded3611a2087f95ce24f2e2da37fa0e4f01342627231420",
-      "download_count": 29,
+      "download_count": 56,
       "created_at": "2026-12-07T11:11:07Z",
       "updated_at": "2026-12-07T11:11:11Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-x64-musl.tar.xz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 41842403,
       "digest": "sha256:f441f15a956505ad0fedfb4412f64cbf39b479e2899b319de104d9811230c491",
-      "download_count": 31,
+      "download_count": 43,
       "created_at": "2026-12-07T11:11:08Z",
       "updated_at": "2026-12-07T11:11:12Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-x64-musl.tar.zst"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 65010228,
       "digest": "sha256:5fb1852d53073644a6024edab1cb9740b71f4ed84fda402eb605f20e2ecc0db3",
-      "download_count": 6965,
+      "download_count": 28545,
       "created_at": "2026-12-07T11:11:09Z",
       "updated_at": "2026-12-07T11:11:15Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-x64.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 38194412,
       "digest": "sha256:669b860e1cb6871a1a0ca79884699c5decde592774e040797254f6d099e80355",
-      "download_count": 3786,
+      "download_count": 7556,
       "created_at": "2026-12-07T11:11:12Z",
       "updated_at": "2026-12-07T11:11:15Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-x64.tar.xz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 46321989,
       "digest": "sha256:e0c9defaf79f4a5f3c054eb1cbf2bd7d3e66e63e2277738c288c8f90663dfcfa",
-      "download_count": 24664,
+      "download_count": 63335,
       "created_at": "2026-12-07T11:11:13Z",
       "updated_at": "2026-12-07T11:11:15Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-x64.tar.zst"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 154530192,
       "digest": "sha256:77e95271456565d59bd4139a1f8a685ff6edce658e65255c96c2c5d17db4ca03",
-      "download_count": 122,
+      "download_count": 243,
       "created_at": "2026-12-07T11:11:15Z",
       "updated_at": "2026-12-07T11:11:26Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-arm64"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 53353425,
       "digest": "sha256:9cef44fe9ea5941a6374e189cecfc805c0017ddf871fea138bb0e6f658e3978a",
-      "download_count": 715,
+      "download_count": 2872,
       "created_at": "2026-12-07T11:11:15Z",
       "updated_at": "2026-12-07T11:11:19Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-arm64.tar.gz"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 32196864,
       "digest": "sha256:7490fbb5e7cec08d4ba40b07901d90838da39536e56d922e28f77d446c4bbee5",
-      "download_count": 34,
+      "download_count": 62,
       "created_at": "2026-12-07T11:11:16Z",
       "updated_at": "2026-12-07T11:11:18Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-arm64.tar.xz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 49112786,
       "digest": "sha256:4b71ab1ee0ddc9572f04ca4d70a4d19df360865ea5d4b1ca397257a907181dc4",
-      "download_count": 1872,
+      "download_count": 5879,
       "created_at": "2026-12-07T11:11:18Z",
       "updated_at": "2026-12-07T11:11:22Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-arm64.tar.zst"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 189400672,
       "digest": "sha256:582f71aeba34add163cb8be19e62bc5400ce9cf41ce4b12bee6fec106ebba4e2",
-      "download_count": 19,
+      "download_count": 31,
       "created_at": "2026-12-07T11:11:18Z",
       "updated_at": "2026-12-07T11:11:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-x64"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 71152724,
       "digest": "sha256:542f7eb2c9d25b66895bb19d2c885fa0af4e4a4b599e2d500522e56bf89a3ac0",
-      "download_count": 72,
+      "download_count": 198,
       "created_at": "2026-12-07T11:11:19Z",
       "updated_at": "2026-12-07T11:11:25Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-x64.tar.gz"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 46240288,
       "digest": "sha256:04a87dd32130989d9e142390f515a991789635c7b13226ce615898ed5db4ad38",
-      "download_count": 11,
+      "download_count": 14,
       "created_at": "2026-12-07T11:11:19Z",
       "updated_at": "2026-12-07T11:11:24Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-x64.tar.xz"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 65366498,
       "digest": "sha256:7195f1b30aabc194ea49f3ee493b312c7604179d921ed8e08028f48a4af130d7",
-      "download_count": 58,
+      "download_count": 256,
       "created_at": "2026-12-07T11:11:23Z",
       "updated_at": "2026-12-07T11:11:27Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-x64.tar.zst"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 236825720,
       "digest": "sha256:1fcdc92a7ffaeb8a6aa9a8fccd8fdff62e265802ab29fd4295a45726cb9f5338",
-      "download_count": 10,
+      "download_count": 14,
       "created_at": "2026-12-07T11:11:24Z",
       "updated_at": "2026-12-07T11:11:41Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-windows-arm64.exe"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 87817335,
       "digest": "sha256:be4975bcaeb8abf3cccf68c3e36ae91039140b4123d7ec1f22252a88a007c2c7",
-      "download_count": 94,
+      "download_count": 304,
       "created_at": "2026-12-07T11:11:25Z",
       "updated_at": "2026-12-07T11:11:34Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-windows-arm64.zip"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 283846776,
       "digest": "sha256:863c093c7b136e81cd2a47da85e9fbddc8e86c9fbb041b7985d8e9c660dffd3c",
-      "download_count": 43,
+      "download_count": 105,
       "created_at": "2026-12-07T11:11:26Z",
       "updated_at": "2026-12-07T11:11:41Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-windows-x64.exe"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 96207324,
       "digest": "sha256:57e7f70bab97a67afd7dd599283eff5782b52f7934e6c4d5912621d955b63d6e",
-      "download_count": 2116,
+      "download_count": 6233,
       "created_at": "2026-12-07T11:11:27Z",
       "updated_at": "2026-12-07T11:11:35Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-windows-x64.zip"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 5590,
       "digest": "sha256:35defa48be0cfbdf15d756319a97a59cbbfed43029397f5a10ab4272daad7ecc",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-07T11:17:32Z",
       "updated_at": "2026-12-07T11:17:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise.bash"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 3435,
       "digest": "sha256:6ce5a37ef20997b45566abe1fedd98f06b370e3cd8b3ec5e039a51ced22e9c08",
-      "download_count": 202,
+      "download_count": 423,
       "created_at": "2026-12-07T11:17:32Z",
       "updated_at": "2026-12-07T11:17:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise.fish"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 4754,
       "digest": "sha256:642413cb446670479f41aefee43d71cee5e8688319910ab11e62355a71d42f45",
-      "download_count": 203,
+      "download_count": 427,
       "created_at": "2026-12-07T11:17:32Z",
       "updated_at": "2026-12-07T11:17:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise.powershell"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 560374,
       "digest": "sha256:6a4b5bb1e038d5a37d041ece3752e68ef87bcc908fc3996a5040d6e4f592f9c1",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-07T11:17:32Z",
       "updated_at": "2026-12-07T11:17:33Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise.usage.kdl"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 5838,
       "digest": "sha256:00409228e124a9f64996b21e4c958dfb9dc71a952326361cf70a67bbd59f9c89",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-07T11:17:32Z",
       "updated_at": "2026-12-07T11:17:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/mise.zsh"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 43572,
       "digest": "sha256:b19b44870ca512674ae47bc26ec53e337525719d34c7949b7880c8a70abc681d",
-      "download_count": 3586,
+      "download_count": 49246,
       "created_at": "2026-12-07T11:19:19Z",
       "updated_at": "2026-12-07T11:19:19Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/packslip.sigstore.json"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 4976,
       "digest": "sha256:331fd961f7c408c2bb2ef4315bff20a0ed688c8e0b0a5c57923aa4de8b5bcf5e",
-      "download_count": 1220,
+      "download_count": 2746,
       "created_at": "2026-12-07T11:10:32Z",
       "updated_at": "2026-12-07T11:10:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/SHASUMS256.asc"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 4094,
       "digest": "sha256:42c3be9c1e42ca1ed49b5d57a2b1a6aa989bdae06d2208ed7eb9c639d3d3b6e6",
-      "download_count": 20916,
+      "download_count": 63348,
       "created_at": "2026-12-07T11:10:32Z",
       "updated_at": "2026-12-07T11:10:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/SHASUMS256.txt"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 309,
       "digest": "sha256:aab6cd0df568ebdfc3ceebf64b321e471af3f498420c731f5717796523d54330",
-      "download_count": 20005,
+      "download_count": 61405,
       "created_at": "2026-12-07T11:10:32Z",
       "updated_at": "2026-12-07T11:10:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/SHASUMS256.txt.minisig"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 7683,
       "digest": "sha256:72dcadbb6aa4cf98961708d02126be358fd2029b5d17963e0e384e44f5e7ace4",
-      "download_count": 18,
+      "download_count": 26,
       "created_at": "2026-12-07T11:10:32Z",
       "updated_at": "2026-12-07T11:10:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/SHASUMS512.asc"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 6801,
       "digest": "sha256:755ddbff7aca6b285e63a30d91c406871d21a497756d60cdfd657b63f57a2ddf",
-      "download_count": 20,
+      "download_count": 62,
       "created_at": "2026-12-07T11:10:32Z",
       "updated_at": "2026-12-07T11:10:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/SHASUMS512.txt"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 309,
       "digest": "sha256:3dd7d34a693be27d6cf0516ac407023fd301309d01d832b6a0505e8351b387d1",
-      "download_count": 20,
+      "download_count": 61,
       "created_at": "2026-12-07T11:10:32Z",
       "updated_at": "2026-12-07T11:10:32Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/SHASUMS512.txt.minisig"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:2e78aeeea3e9a226e3c263ef2e03fe7abeef3788c34ae390086cb86859c0cb56",
-      "download_count": 17,
+      "download_count": 21,
       "created_at": "2026-12-07T11:11:33Z",
       "updated_at": "2026-12-07T11:11:33Z",
       "browser_download_url": "https://github.com/jdx/mise/releases/download/v2026.12.5/v2026.12.5.tar.gz.sig"
@@ -2166,14 +2166,14 @@
   "body": "mise now warns when a file task has `#USAGE` lines that it ignores, and the registry adds `tgrep`.\n\n## Fixed\n\n- **File tasks now warn when a `#USAGE` line is ignored.** mise reads only the first block of `#USAGE` lines. The block ends at the first line that isn't a `#USAGE` line, a `#MISE` line or an empty comment (`#`). Before this release, any `#USAGE` line after that point was dropped without a message, so subcommands or flags could go missing with no explanation. mise now prints a warning once per run that names the first ignored line. The warning appears wherever the spec is read, including `mise run`, `mise tasks` and completions. Parsing hasn't changed: declarations spread through a file are still not supported, so move every `#USAGE` line into the first block, above your handler functions. A blank line between two `#USAGE` groups also ends the block, and a heredoc that contains `#USAGE` lines after the task's own block will also trigger this warning. Reported by @lewxdev. [#16548](https://github.com/jdx/mise/pull/16548)\n\n  ```text\n  mise WARN  mise-tasks/example:7: this #USAGE line is ignored. mise reads one block of #USAGE lines, which ends at the first line that is not a #USAGE line, a #MISE line or an empty comment: move it into the first block.\n  ```\n\n## Registry\n\n- Added `tgrep` ([microsoft/tgrep](https://github.com/microsoft/tgrep)), a trigram-indexed grep for large codebases. `mise use tgrep` now installs it; before, you needed `aqua:microsoft/tgrep`. [#16558](https://github.com/jdx/mise/pull/16558)\n\n**Full Changelog**: https://github.com/jdx/mise/compare/v2026.12.4...v2026.12.5\n\n## 💚 Sponsor mise\n\nmise is built and maintained by [@jdx](https://github.com/jdx), an open source developer at [**entire.io**](https://entire.io/), the title sponsor of his open source work.\n\nIf mise saves you or your team time, please consider becoming an [individual or company sponsor](https://jdx.dev/sponsors.html). Your support funds ongoing development and helps keep mise fast, free, and independent.\n",
   "reactions": {
     "url": "https://api.github.com/repos/jdx/mise/releases/472179112/reactions",
-    "total_count": 7,
-    "+1": 3,
+    "total_count": 12,
+    "+1": 6,
     "-1": 0,
     "laugh": 0,
-    "hooray": 3,
+    "hooray": 4,
     "confused": 0,
     "heart": 0,
-    "rocket": 1,
+    "rocket": 2,
     "eyes": 0
   },
   "mentions_count": 1
