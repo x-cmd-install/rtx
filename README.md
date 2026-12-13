@@ -38,22 +38,22 @@ Total: **933,538** lines of code across **4222** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 36,992 · **Forks**: 1,573 · **Open issues**: 2,127 · **Contributors**: 1,080
+- **Stars**: 37,010 · **Forks**: 1,574 · **Open issues**: 2,129 · **Contributors**: 1,080
 
 ## Totals (cumulative)
 
-- **Releases**: 693 · **Merged PRs**: 9640 · **Open PRs**: 22 · **Closed issues**: 2108 · **Open issues**: 19 · **Commits**: 11319
+- **Releases**: 693 · **Merged PRs**: 9640 · **Open PRs**: 24 · **Closed issues**: 2109 · **Open issues**: 20 · **Commits**: 11319
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 18 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 41 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 62 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-17 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-22 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-13 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 40 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 61 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-18 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-23 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -128,4 +128,4 @@ Install metadata for rtx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:48:30Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:22:01Z._
