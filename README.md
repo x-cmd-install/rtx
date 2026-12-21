@@ -14,15 +14,15 @@ x install rtx
 
 ## Code insight
 
-Total: **1,024,715** lines of code across **4517** files in the top 5 languages.
+Total: **1,060,513** lines of code across **4662** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 707,872 | 37,829 | 54,069 | 1297 |
-| Bash | 122,074 | 24,269 | 22,913 | 2090 |
+| Rust | 739,327 | 39,341 | 55,869 | 1394 |
+| Bash | 125,948 | 24,791 | 23,214 | 2137 |
 | Yaml | 118,712 | 156 | 778 | 4 |
-| Json | 29,447 | 0 | 0 | 26 |
-| Toml | 14,365 | 697 | 1,113 | 1100 |
+| Json | 29,542 | 0 | 0 | 26 |
+| Toml | 14,496 | 699 | 1,118 | 1101 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,024,715** lines of code across **4517** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2026.12.14` (2026-12-19)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 60
 
 ## Popularity
 
-- **Stars**: 37,216 · **Forks**: 1,579 · **Open issues**: 2,179 · **Contributors**: 1,079
+- **Stars**: 37,242 · **Forks**: 1,579 · **Open issues**: 2,187 · **Contributors**: 1,079
 
 ## Totals (cumulative)
 
-- **Releases**: 700 · **Merged PRs**: 9945 · **Open PRs**: 30 · **Closed issues**: 2176 · **Open issues**: 3 · **Commits**: 11624
+- **Releases**: 700 · **Merged PRs**: 9952 · **Open PRs**: 11 · **Closed issues**: 2176 · **Open issues**: 11 · **Commits**: 11631
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 21 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 41 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 63 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-21 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 40 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 63 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-31 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -129,4 +129,4 @@ Install metadata for rtx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:51:11Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:24:03Z._
